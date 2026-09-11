@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>SASP — Crime Investigation Division</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>SASP — Crime Investigation Division</h1>
+    <p>Système de gestion des enquêtes — Accréditation requise</p>
+  </header>
+
+  <main class="container">
+    <section class="stats">
+      <div class="card">
+        <span>NOUVELLE ENQUÊTE</span>
+        <button>+</button>
+      </div>
+      <div class="card"><span>Enquêtes en cours</span><strong>0</strong></div>
+      <div class="card"><span>Classées</span><strong>0</strong></div>
+      <div class="card"><span>Cold cases</span><strong>0</strong></div>
+      <div class="card"><span>Total dossiers</span><strong>0</strong></div>
+    </section>
+
+    <section class="filters">
+      <div>
+        <label>Statut</label>
+        <select>
+          <option>Tous</option>
+          <option>En cours</option>
+          <option>Classé</option>
+          <option>Cold case</option>
+        </select>
+      </div>
+      <div>
+        <label>Type</label>
+        <select>
+          <option>Tous</option>
+          <option>Trafic de drogue</option>
+          <option>Fusillade</option>
+          <option>Meurtre</option>
+          <option>Braquage</option>
+          <option>Enlèvement</option>
+          <option>Extorsion</option>
+          <option>Corruption</option>
+          <option>Autre</option>
+        </select>
+      </div>
+      <div>
+        <label>Gang</label>
+        <select>
+          <option>Tous</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="cases">
+      <h2>Dossiers</h2>
+      <div class="case">
+        <h3>#SASP-CID-2026-0001</h3>
+        <p>Nom du dossier — court résumé ici.</p>
+        <button>Ouvrir</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #050b16;
+  color: #e5e9f0;
+}
+
+.topbar {
+  background: #0b1f3a;
+  padding: 20px;
+  border-bottom: 2px solid #1f3b70;
+  text-align: center;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 24px;
+  letter-spacing: 1px;
+}
+
+.container {
+  padding: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.stats {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: #0f1c33;
+  border: 1px solid #1f3b70;
+  padding: 10px 15px;
+  border-radius: 4px;
+  min-width: 150px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.filters {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.filters label {
+  font-size: 12px;
+  display: block;
+  margin-bottom: 3px;
+}
+
+.filters select {
+  background: #0f1c33;
+  border: 1px solid #1f3b70;
+  color: #e5e9f0;
+  padding: 5px;
+  border-radius: 3px;
+}
+
+.cases h2 {
+  margin-bottom: 10px;
+}
+
+.case {
+  background: #0f1c33;
+  border: 1px solid #1f3b70;
+  padding: 10px 15px;
+  border-radius: 4px;
+}
+
+.case h3 {
+  margin: 0 0 5px;
+}
+
+button {
+  background: #1f3b70;
+  color: #e5e9f0;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #29508f;
+}
+
+
